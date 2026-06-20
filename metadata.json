@@ -1,0 +1,6 @@
+{
+  "name": "Pizza Up! - Akid Lotfi",
+  "description": "Site officiel de PIZZA UP! à Akid Lotfi, Oran. Découvrez notre menu de pizzas artisanales savoureuses, lisez les avis de nos clients et passez commande.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
